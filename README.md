@@ -1,11 +1,14 @@
-<p align="center"> <img src="doc/RavenX.png" alt="RavenX logo: a black raven carrying a white envelope" width="280"> </p> <h1 align="center">RavenX</h1> <p align="center"> <b>A high-performance utility for fast, secure transfer of large folders between systems over SSH, with built-in integrity verification and automatic resume.</b> </p> <p align="center"><i>Send a raven, get it back intact.</i></p>
+<p align="center">
+  <img src="doc/RavenX.png" alt="RavenX logo: a black raven carrying a white envelope" width="280">
+</p>
 
+<h1 align="center">RavenX</h1>
 
-# RavenX
+<p align="center">
+  <b>A high-performance utility for fast, secure transfer of large folders between systems over SSH, with built-in integrity verification and automatic resume.</b>
+</p>
 
-**A high-performance utility for fast, secure transfer of large folders between systems over SSH, with built-in integrity verification and automatic resume.**
-
-*Send a raven, get it back intact.*
+<p align="center"><i>Send a raven, get it back intact.</i></p>
 
 ---
 
